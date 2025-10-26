@@ -133,14 +133,3 @@ form.addEventListener("submit", (e) => {
     ok.classList.add("hide");
   }
 });
-
-// Reveal on scroll
-// const io = new IntersectionObserver(
-//   (es) => {
-//     for (const e of es) {
-//       if (e.isIntersecting) e.target.classList.add("is-visible");
-//     }
-//   },
-//   { threshold: 0.15 }
-// );
-// $$(".reveal").forEach((el) => io.observe(el));
